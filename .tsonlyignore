@@ -1,0 +1,2 @@
+# Config the tooling here still loads as JavaScript. Convert it, then delete the line.
+/eslint.config.js
